@@ -41,12 +41,6 @@ small{color:#61625b}
 .cover{width:100%;display:block;border-radius:13px;aspect-ratio:1.7}
 h3{font-size:24px;letter-spacing:-.045em;margin:8px 0}
 .meta{margin-top:19px;font-size:11px}
-details{margin-top:18px;border-top:1px solid var(--rule)}
-summary{list-style:none;cursor:pointer;font-size:15px;font-weight:bold;padding:13px 0}
-summary::-webkit-details-marker{display:none}
-summary:after{content:'+';font-size:22px;font-weight:400}
-details[open] summary:after{content:'−'}
-details p+p{margin-top:12px}
 #about{display:grid;grid-template-columns:1fr 2fr;gap:25px}
 #about p{font-size:19px;max-width:60ch}
 #contact h2{margin:20px 0 30px}
@@ -69,6 +63,37 @@ section{padding:35px 0}
 .heading small{display:none}
 footer{font-size:12px}
 }
+
+button{font:inherit;color:inherit;cursor:pointer;background:none;border:0;padding:0}
+#copy{margin:12px;text-decoration:underline;text-underline-offset:4px;font-size:15px}
+article{position:relative}
+.open{display:flex;justify-content:space-between;align-items:center;width:100%;border-top:1px solid var(--rule);padding:14px 0;margin-top:18px;font-weight:bold;text-align:left}
+.open:after{content:"";position:absolute;inset:0;border-radius:12px}
+.open:focus-visible:after{outline:3px solid #a8340e;outline-offset:5px}
+article:hover .open,article:hover h3{color:#a8340e}
+.cover{transition:transform .2s}
+article:hover .cover{transform:translateY(-4px)}
+dialog{background:var(--paper);color:var(--ink);border:none;border-radius:18px;width:min(92vw,690px);padding:0;max-height:90dvh;overscroll-behavior:contain}
+dialog::backdrop{background:#131410a8}
+body:has(dialog[open]){overflow:hidden}
+.topline{position:sticky;top:0;background:var(--paper);display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--rule);padding:14px 5%}
+.topline button{border:1px solid #bbb;border-radius:30px;padding:5px 15px;font-size:14px}
+.topline button:hover{background:#23241e;color:white}
+.story{padding:5%}
+.story h2{font-size:clamp(30px,5vw,43px);margin:9px 0 15px}
+.story p{max-width:none}
+.story h3{font-size:20px;margin-top:22px}
+.panel{border-radius:12px;padding:18px;margin:22px 0;background:#f3e2ce}
+.panel strong{display:block;margin-bottom:12px}
+.row{display:grid;grid-template-columns:6.6em 1fr 4.5em;align-items:center;font-size:14px;margin:10px 0;gap:8px}
+.row i{display:block;height:13px;border-radius:0 5px 5px 0;background:#a9421e;width:var(--size)}
+.row b{text-align:right}
+.panel p{font-size:14px;color:#30302b}
+.green{background:#dce8db}.green i{background:#236047}
+.purple{background:#e5e0f6}
+.purple p+p{margin-top:12px}
+.next{border-top:1px solid var(--rule);padding-top:18px;margin-top:24px;font-weight:bold;width:100%;text-align:right}
+@media(max-width:480px){.row{font-size:12px}.panel{padding:12px}.topline small{font-size:10px}#copy{margin-left:0;display:block}}
 </style>
 </head>
 <body id="top">
@@ -94,8 +119,7 @@ footer{font-size:12px}
 <path fill="#fff1d4" d="M170 136Q163 116 146 107C124 91 136 75 150 89Q158 100 166 103C126 62 160 66 170 81C182 63 211 67 176 103Q187 97 193 88C209 76 214 97 195 108Q176 119 170 136"/></g></svg>
 <div class="meta">Python · pandas <span>01</span></div><h3>Coffee shop sales</h3>
 <p>Which drinks sell the most, and how do three branches compare on revenue?</p>
-<details><summary>Read case study</summary><p>I standardised product and branch names and removed three duplicate orders. Those duplicates had inflated revenue by $24.50.</p><p>Across 37 orders, lattes accounted for 27 of 87 drinks. Borrowdale led with $101.50 of the $269 total. I’d check daily demand and shared ingredient usage before changing milk orders.</p></details>
-</article>
+<button class="open" aria-haspopup="dialog" aria-controls="project0" aria-label="Preview Coffee shop sales">Preview project <span class="arrow">↗</span></button></article>
 <article>
 <svg class="cover" viewBox="0 0 340 200" aria-hidden="true">
 <rect width="340" height="200" fill="#d1dfcd"/>
@@ -103,20 +127,65 @@ footer{font-size:12px}
 <g transform="translate(37 0)"><use href="#bar" y="145"/><use href="#bar" x="54" y="110"/><use href="#bar" x="108" y="78"/><use href="#bar" x="162" y="94"/><use href="#bar" x="216" y="40"/></g></svg>
 <div class="meta">Excel · HR analytics <span>02</span></div><h3>Labour cost reporting</h3>
 <p>What explains a change in payroll costs from one month to the next?</p>
-<details><summary>Read case study</summary><p>In my HR role, I compared payroll periods by department and separated changes in headcount from changes in overtime, allowances and once-off payments.</p><p>A new group of drivers can raise ongoing salary costs. Public holiday overtime can create a temporary spike. Separating the two helps managers decide how much of an increase to carry into next month’s budget.</p></details>
-</article>
+<button class="open" aria-haspopup="dialog" aria-controls="project1" aria-label="Preview Labour cost reporting">Preview project <span class="arrow">↗</span></button></article>
 <article>
 <svg class="cover" viewBox="0 0 340 200" aria-hidden="true"><rect width="340" height="200" fill="#dbd6ef"/><g id="clusters"></g></svg>
 <div class="meta">Python · Clustering <span>03</span></div><h3>Customer segmentation</h3>
 <p>How could a retailer group customers by purchasing behaviour?</p>
-<details><summary>Read sample approach</summary><p>I’d start with three measures for each customer. How recently did they shop, how often did they return and how much did they spend?</p><p>After scaling the measures to comparable ranges, I’d group similar customers and test whether targeted offers improve repeat purchases against a control group.</p></details>
-</article>
+<button class="open" aria-haspopup="dialog" aria-controls="project2" aria-label="Preview Customer segmentation">Preview project <span class="arrow">↗</span></button></article>
 </div></section>
 <section id="about"><h2>About me<em>.</em></h2><p>I studied Informatics at Stellenbosch University and got my start in HR. Preparing monthly labour cost reports taught me to ask what changed behind each number. Today I’m building on that experience with Excel, SQL and Python as I move into business and data analytics.</p></section>
-<!-- Replace the sample address in both places before publishing. -->
-<section id="contact"><div class="label">Contact</div><h2>Let’s talk about your data<em>.</em></h2><a class="pill" href="mailto:mapfuise@gmail.com">mapfuise@gmail.com <span class="arrow">↗</span></a></section>
+
+<section id="contact"><div class="label">Contact</div><h2>Let’s talk about your data<em>.</em></h2><a class="pill" href="mailto:mapfuise@gmail.com">mapfuise@gmail.com <span class="arrow">↗</span></a> <button id="copy" aria-live="polite">Copy email</button></section>
 </main><footer>© 2027 Tinotenda Mapfuise <a href="#top">Back to top ↑</a></footer>
-<script>
+<dialog id="project0" aria-labelledby="title0">
+<div class="topline"><small>01 / 03 · In progress</small><form method="dialog"><button autofocus>Close ×</button></form></div>
+<div class="story"><div class="label">Python · pandas  · Practice dataset</div><h2 id="title0">Coffee shop sales<em>.</em></h2><p>Which drinks sell the most, and how do three branches compare on revenue?</p><h3>Cleaning the sales records</h3><p>Three duplicate orders inflated sales by eight drinks and $24.50. I removed them, standardised product and branch names and kept three orders with missing payment methods under “Unknown”.</p>
+<div class="panel"><strong>Revenue by branch · 37 orders</strong>
+<div class="row">Borrowdale<i style="--size:100%"></i><b>$101.50</b></div>
+<div class="row">CBD<i style="--size:89.16%"></i><b>$90.50</b></div>
+<div class="row">Avondale<i style="--size:75.86%"></i><b>$77.00</b></div>
+<p>Borrowdale accounted for 37.7% of the $269 in revenue.</p></div>
+<h3>What to check before ordering more stock</h3><p>Lattes led with 27 of 87 drinks sold, ten more than mochas. Before increasing milk orders, I’d compare daily sales of all milk-based drinks with waste and delivery times at each branch.</p>
+<button class="next" aria-controls="project1">Next · Labour cost reporting →</button></div></dialog><dialog id="project1" aria-labelledby="title1">
+<div class="topline"><small>02 / 03 · In progress</small><form method="dialog"><button autofocus>Close ×</button></form></div>
+<div class="story"><div class="label">Excel · HR analytics  · Work example</div><h2 id="title1">Labour cost reporting<em>.</em></h2><p>What explains a change in payroll costs from one month to the next?</p><h3>Separating ongoing costs from one-off payments</h3><p>In my HR role, I compared monthly payroll totals by department in Excel. I checked staffing changes, overtime and allowances to explain where costs had moved.</p>
+<div class="panel green"><strong>Illustrative breakdown · $5,000 increase</strong>
+<div class="row">New hires<i style="--size:100%"></i><b>+$3,000</b></div>
+<div class="row">Overtime<i style="--size:50%"></i><b>+$1,500</b></div>
+<div class="row">Awards<i style="--size:16.67%"></i><b>+$500</b></div>
+<p>Fictional figures for this example. No employer payroll data is shown.</p></div>
+<h3>How I’d adjust the forecast</h3><p>I’d confirm start dates and budget a full month of pay for the new hires. I’d check next month’s holiday roster before carrying overtime forward and exclude the one-off awards.</p>
+<button class="next" aria-controls="project2">Next · Customer segmentation →</button></div></dialog><dialog id="project2" aria-labelledby="title2">
+<div class="topline"><small>03 / 03 · In progress</small><form method="dialog"><button autofocus>Close ×</button></form></div>
+<div class="story"><div class="label">Python · Clustering  · Proposed analysis</div><h2 id="title2">Customer segmentation<em>.</em></h2><p>How could a retailer group customers by purchasing behaviour?</p><h3>Building a customer profile</h3><p>I’d summarise each shopper’s purchase history using days since the last order, number of orders and total spend. Then I’d scale those measures and test whether similar patterns emerge across different time periods.</p>
+<div class="panel purple"><strong>Example profiles to test</strong>
+<p><b>Regular shoppers</b><br>Last order 5 days ago · 12 orders · $480 spent</p>
+<p><b>Previously active shoppers</b><br>Last order 95 days ago · 11 orders · $460 spent</p>
+<p>These profiles are fictional examples. The analysis is still in progress.</p></div>
+<h3>How I’d test a campaign</h3><p>Among previously active shoppers, I’d randomly select half to receive a return offer. After 30 days I’d compare repeat purchase rates and profit per customer across both groups, including the cost of discounts.</p>
+<button class="next" aria-controls="project0">Next · Coffee shop sales →</button></div></dialog><script>
+document.querySelectorAll('button[aria-controls]').forEach(button=>{
+ button.onclick=()=>{
+  const previous=button.closest('dialog');
+  if(previous)previous.close();
+  const modal=document.getElementById(button.getAttribute('aria-controls'));
+  modal.showModal();
+  modal.scrollTop=0;
+ };
+});
+document.querySelectorAll('dialog').forEach(d=>d.onclick=e=>{
+ if(e.target===d && !d.matches(':hover'))d.close();
+});
+const copy=document.getElementById('copy');
+copy.onclick=async()=>{
+ const link=document.querySelector('a[href^="mailto:"]');
+ const address=link.getAttribute('href').slice(7);
+ try{await navigator.clipboard.writeText(address);copy.textContent='Email copied ✓'}
+ catch{window.prompt('Copy my email address',address)}
+ setTimeout(()=>copy.textContent='Copy email',2200);
+};
+
 // Illustrative landscape, drawn locally without external libraries.
 const ctx=document.querySelector('canvas').getContext('2d');
 ctx.scale(2,2);
