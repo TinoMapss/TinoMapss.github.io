@@ -1,0 +1,71 @@
+[
+  {
+    "title": "Coffee shop sales",
+    "category": "Practice dataset",
+    "tools": [
+      "Python",
+      "pandas"
+    ],
+    "status": "In progress",
+    "cover": "Coffee",
+    "description": "Which drinks sell the most, and how do three branches compare on revenue?",
+    "methodTitle": "Cleaning the sales records",
+    "method": "Three duplicate orders inflated sales by eight drinks and $24.50. I removed them, standardised product and branch names and kept three orders with missing payment methods under “Unknown”.",
+    "chartTitle": "Revenue by branch · 37 orders",
+    "chart": "Borrowdale | $101.50\nCBD | $90.50\nAvondale | $77.00",
+    "findings": "Borrowdale accounted for 37.7% of the $269 in revenue.",
+    "recommendationTitle": "What to check before ordering more stock",
+    "recommendations": "Lattes led with 27 of 87 drinks sold, ten more than mochas. Before increasing milk orders, I’d compare daily sales of all milk-based drinks with waste and delivery times at each branch.",
+    "github": "",
+    "dashboard": "",
+    "image": "",
+    "report": "",
+    "dataset": ""
+  },
+  {
+    "title": "Labour cost reporting",
+    "category": "Work example",
+    "tools": [
+      "Excel",
+      "HR analytics"
+    ],
+    "status": "In progress",
+    "cover": "Columns",
+    "description": "What explains a change in payroll costs from one month to the next?",
+    "methodTitle": "Separating ongoing costs from one-off payments",
+    "method": "In my HR role, I compared monthly payroll totals by department in Excel. I checked staffing changes, overtime and allowances to explain where costs had moved.",
+    "chartTitle": "Illustrative breakdown · $5,000 increase",
+    "chart": "New hires | +$3,000\nOvertime | +$1,500\nAwards | +$500",
+    "findings": "Fictional figures for this example. No employer payroll data is shown.",
+    "recommendationTitle": "How I’d adjust the forecast",
+    "recommendations": "I’d confirm start dates and budget a full month of pay for the new hires. I’d check next month’s holiday roster before carrying overtime forward and exclude the one-off awards.",
+    "github": "",
+    "dashboard": "",
+    "image": "",
+    "report": "",
+    "dataset": ""
+  },
+  {
+    "title": "Customer segmentation",
+    "category": "Proposed analysis",
+    "tools": [
+      "Python",
+      "Clustering"
+    ],
+    "status": "In progress",
+    "cover": "Clusters",
+    "description": "How could a retailer group customers by purchasing behaviour?",
+    "methodTitle": "Building a customer profile",
+    "method": "I’d summarise each shopper’s purchase history using days since the last order, number of orders and total spend. Then I’d scale those measures and test whether similar patterns emerge across different time periods.",
+    "chartTitle": "Example profiles to test",
+    "chart": "",
+    "findings": "Regular shoppers\nLast order 5 days ago · 12 orders · $480 spent\n\nPreviously active shoppers\nLast order 95 days ago · 11 orders · $460 spent\n\nThese profiles are fictional examples. The analysis is still in progress.",
+    "recommendationTitle": "How I’d test a campaign",
+    "recommendations": "Among previously active shoppers, I’d randomly select half to receive a return offer. After 30 days I’d compare repeat purchase rates and profit per customer across both groups, including the cost of discounts.",
+    "github": "",
+    "dashboard": "",
+    "image": "",
+    "report": "",
+    "dataset": ""
+  }
+]

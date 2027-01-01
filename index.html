@@ -5,96 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Tinotenda Mapfuise | Business &amp; Data Analytics</title>
 <meta name="description" content="Explore Tinotenda Mapfuise’s portfolio of payroll reporting, retail data analysis and customer segmentation projects.">
-<style>
-*{box-sizing:border-box}
-:root{--paper:#faf9f4;--ink:#20211e;--accent:#ef5727;--rule:#d9d8d0}
-body{margin:0 auto;width:min(88%,1220px);background:var(--paper);color:var(--ink);font:16px/1.55 Arial,Helvetica,sans-serif}
-a{color:inherit;text-decoration:none}
-header,nav,.actions,.heading,footer,summary,.meta{display:flex;align-items:center;justify-content:space-between}
-header{height:86px;border-bottom:1px solid var(--rule)}
-.brand{font-size:28px;font-weight:900;letter-spacing:-2px}
-em{color:var(--accent);font-style:normal}
-nav,.actions{gap:34px;font-weight:500;font-size:15px}
-nav a:hover,.plain:hover,summary:hover{color:#af3914}
-.pill{display:inline-flex;align-items:center;justify-content:center;gap:19px;padding:12px 22px;border-radius:30px;color:white;background:var(--ink);font-weight:600}
-.pill:hover{background:#a8340e;color:white}
-nav .pill{padding:8px 18px;gap:12px}
-.arrow{font-size:20px;line-height:1}
-.hero{display:grid;grid-template-columns:47% 53%;align-items:center;padding:clamp(55px,6vw,95px) 0}
-.label,.meta,figcaption,small{font:12px/1.5 'Courier New',monospace;text-transform:uppercase;letter-spacing:1.3px}
-.label{display:flex;align-items:center;gap:11px;font-weight:bold}
-.label:before{content:'';background:var(--accent);width:26px;height:2px}
-h1,h2,h3,p,figure{margin:0}
-h1{font-size:clamp(65px,8vw,113px);letter-spacing:-.078em;line-height:.92;margin:25px 0 24px -.055em}
-p{color:#555650;max-width:47ch}
-.intro{font-size:clamp(17px,1.4vw,20px);max-width:40ch}
-.actions{justify-content:flex-start;margin-top:30px;gap:26px}
-.plain{border-bottom:1px solid;padding:3px 0}
-figure{position:relative}
-canvas{display:block;width:100%;aspect-ratio:1.41}
-figcaption{text-align:center;font-size:10px;letter-spacing:1.6px;color:#696a61}
-section,footer{border-top:1px solid var(--rule);padding:48px 0 65px}
-h2{font-size:clamp(34px,3.6vw,52px);line-height:1.1;letter-spacing:-.06em}
-.heading{margin-bottom:30px}
-small{color:#61625b}
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;align-items:start}
-.cover{width:100%;display:block;border-radius:13px;aspect-ratio:1.7}
-h3{font-size:24px;letter-spacing:-.045em;margin:8px 0}
-.meta{margin-top:19px;font-size:11px}
-#about{display:grid;grid-template-columns:1fr 2fr;gap:25px}
-#about p{font-size:19px;max-width:60ch}
-#contact h2{margin:20px 0 30px}
-footer{padding:24px 0;font-size:14px}
-@media(max-width:850px){
-.hero{grid-template-columns:52% 48%}
-.cards{grid-template-columns:1fr}
-article{max-width:590px;margin:auto;width:100%}
-article p{max-width:none}
-}
-@media(max-width:700px){
-header{height:70px}nav{gap:16px;font-size:14px}nav .pill{padding:7px 12px;gap:5px}
-.hero,#about{grid-template-columns:1fr}
-.hero{gap:31px;padding:46px 0 36px}
-h1{font-size:min(17vw,94px)}
-.label{font-size:11px}
-.actions{gap:20px;font-size:14px}
-.actions .pill{padding:12px 17px}
-section{padding:35px 0}
-.heading small{display:none}
-footer{font-size:12px}
-}
-
-button{font:inherit;color:inherit;cursor:pointer;background:none;border:0;padding:0}
-#copy{margin:12px;text-decoration:underline;text-underline-offset:4px;font-size:15px}
-article{position:relative}
-.open{display:flex;justify-content:space-between;align-items:center;width:100%;border-top:1px solid var(--rule);padding:14px 0;margin-top:18px;font-weight:bold;text-align:left}
-.open:after{content:"";position:absolute;inset:0;border-radius:12px}
-.open:focus-visible:after{outline:3px solid #a8340e;outline-offset:5px}
-article:hover .open,article:hover h3{color:#a8340e}
-.cover{transition:transform .2s}
-article:hover .cover{transform:translateY(-4px)}
-dialog{background:var(--paper);color:var(--ink);border:none;border-radius:18px;width:min(92vw,690px);padding:0;max-height:90dvh;overscroll-behavior:contain}
-dialog::backdrop{background:#131410a8}
-body:has(dialog[open]){overflow:hidden}
-.topline{position:sticky;top:0;background:var(--paper);display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--rule);padding:14px 5%}
-.topline button{border:1px solid #bbb;border-radius:30px;padding:5px 15px;font-size:14px}
-.topline button:hover{background:#23241e;color:white}
-.story{padding:5%}
-.story h2{font-size:clamp(30px,5vw,43px);margin:9px 0 15px}
-.story p{max-width:none}
-.story h3{font-size:20px;margin-top:22px}
-.panel{border-radius:12px;padding:18px;margin:22px 0;background:#f3e2ce}
-.panel strong{display:block;margin-bottom:12px}
-.row{display:grid;grid-template-columns:6.6em 1fr 4.5em;align-items:center;font-size:14px;margin:10px 0;gap:8px}
-.row i{display:block;height:13px;border-radius:0 5px 5px 0;background:#a9421e;width:var(--size)}
-.row b{text-align:right}
-.panel p{font-size:14px;color:#30302b}
-.green{background:#dce8db}.green i{background:#236047}
-.purple{background:#e5e0f6}
-.purple p+p{margin-top:12px}
-.next{border-top:1px solid var(--rule);padding-top:18px;margin-top:24px;font-weight:bold;width:100%;text-align:right}
-@media(max-width:480px){.row{font-size:12px}.panel{padding:12px}.topline small{font-size:10px}#copy{margin-left:0;display:block}}
-</style>
+<link rel="stylesheet" href="style.css">
 </head>
 <body id="top">
 <header><a class="brand" href="#top" aria-label="Tinotenda Mapfuise home">TM<em>.</em></a>
@@ -107,119 +18,84 @@ body:has(dialog[open]){overflow:hidden}
 <div class="actions"><a class="pill" href="#projects">View projects <span class="arrow">↓</span></a><a class="plain" href="#about">More about me</a></div></div>
 <figure><canvas id="terrain" width="1410" height="1000" role="img" aria-label="An illustrated orange wireframe landscape inspired by the mountains of Cape Town"></canvas><figcaption>Fig. 01 &nbsp; / &nbsp; Cape Town &nbsp; · &nbsp; 33.92° S &nbsp; 18.42° E</figcaption></figure>
 </div>
-<section id="projects"><div class="heading"><h2>Selected projects<em>.</em></h2><small>01 — 03 &nbsp; / &nbsp; Case studies</small></div>
-<div class="cards">
-<article>
-<svg class="cover" viewBox="0 0 340 200" aria-hidden="true">
-<rect width="340" height="200" fill="#efd6b9"/>
-<g transform="rotate(-25 170 100)">
-<circle cx="175" cy="109" r="78" fill="#c28d63"/><circle cx="170" cy="100" r="78" fill="#fff4dc"/>
-<rect x="208" y="89" width="43" height="23" rx="11" fill="#cbab88"/><rect x="208" y="85" width="43" height="23" rx="11" fill="ivory"/>
-<circle cx="170" cy="102" r="57" fill="#e2cdb0"/><circle cx="170" cy="98" r="55" fill="ivory"/><circle cx="170" cy="98" r="49" fill="#6e341e"/><circle cx="171" cy="100" r="45" fill="#b76534"/>
-<path fill="#fff1d4" d="M170 136Q163 116 146 107C124 91 136 75 150 89Q158 100 166 103C126 62 160 66 170 81C182 63 211 67 176 103Q187 97 193 88C209 76 214 97 195 108Q176 119 170 136"/></g></svg>
-<div class="meta">Python · pandas <span>01</span></div><h3>Coffee shop sales</h3>
-<p>Which drinks sell the most, and how do three branches compare on revenue?</p>
-<button class="open" aria-haspopup="dialog" aria-controls="project0" aria-label="Preview Coffee shop sales">Preview project <span class="arrow">↗</span></button></article>
-<article>
-<svg class="cover" viewBox="0 0 340 200" aria-hidden="true">
-<rect width="340" height="200" fill="#d1dfcd"/>
-<defs><g id="bar"><path fill="#173e32" d="M0 0l24 11v155H0Z"/><path fill="#529175" d="M24 11L48 0v166H24Z"/><path fill="#f5ffdd" d="M0 0l24-11L48 0 24 11Z"/></g></defs>
-<g transform="translate(37 0)"><use href="#bar" y="145"/><use href="#bar" x="54" y="110"/><use href="#bar" x="108" y="78"/><use href="#bar" x="162" y="94"/><use href="#bar" x="216" y="40"/></g></svg>
-<div class="meta">Excel · HR analytics <span>02</span></div><h3>Labour cost reporting</h3>
-<p>What explains a change in payroll costs from one month to the next?</p>
-<button class="open" aria-haspopup="dialog" aria-controls="project1" aria-label="Preview Labour cost reporting">Preview project <span class="arrow">↗</span></button></article>
-<article>
-<svg class="cover" viewBox="0 0 340 200" aria-hidden="true"><rect width="340" height="200" fill="#dbd6ef"/><g id="clusters"></g></svg>
-<div class="meta">Python · Clustering <span>03</span></div><h3>Customer segmentation</h3>
-<p>How could a retailer group customers by purchasing behaviour?</p>
-<button class="open" aria-haspopup="dialog" aria-controls="project2" aria-label="Preview Customer segmentation">Preview project <span class="arrow">↗</span></button></article>
-</div></section>
+<section id="projects"><div class="heading"><h2>Selected projects<em>.</em></h2><small id="total"></small></div>
+<div class="cards" id="cards"></div></section>
 <section id="about"><h2>About me<em>.</em></h2><p>I studied Informatics at Stellenbosch University and got my start in HR. Preparing monthly labour cost reports taught me to ask what changed behind each number. Today I’m building on that experience with Excel, SQL and Python as I move into business and data analytics.</p></section>
 
 <section id="contact"><div class="label">Contact</div><h2>Let’s talk about your data<em>.</em></h2><a class="pill" href="mailto:mapfuise@gmail.com">mapfuise@gmail.com <span class="arrow">↗</span></a> <button id="copy" aria-live="polite">Copy email</button></section>
 </main><footer>© 2027 Tinotenda Mapfuise <a href="#top">Back to top ↑</a></footer>
-<dialog id="project0" aria-labelledby="title0">
-<div class="topline"><small>01 / 03 · In progress</small><form method="dialog"><button autofocus>Close ×</button></form></div>
-<div class="story"><div class="label">Python · pandas  · Practice dataset</div><h2 id="title0">Coffee shop sales<em>.</em></h2><p>Which drinks sell the most, and how do three branches compare on revenue?</p><h3>Cleaning the sales records</h3><p>Three duplicate orders inflated sales by eight drinks and $24.50. I removed them, standardised product and branch names and kept three orders with missing payment methods under “Unknown”.</p>
-<div class="panel"><strong>Revenue by branch · 37 orders</strong>
-<div class="row">Borrowdale<i style="--size:100%"></i><b>$101.50</b></div>
-<div class="row">CBD<i style="--size:89.16%"></i><b>$90.50</b></div>
-<div class="row">Avondale<i style="--size:75.86%"></i><b>$77.00</b></div>
-<p>Borrowdale accounted for 37.7% of the $269 in revenue.</p></div>
-<h3>What to check before ordering more stock</h3><p>Lattes led with 27 of 87 drinks sold, ten more than mochas. Before increasing milk orders, I’d compare daily sales of all milk-based drinks with waste and delivery times at each branch.</p>
-<button class="next" aria-controls="project1">Next · Labour cost reporting →</button></div></dialog><dialog id="project1" aria-labelledby="title1">
-<div class="topline"><small>02 / 03 · In progress</small><form method="dialog"><button autofocus>Close ×</button></form></div>
-<div class="story"><div class="label">Excel · HR analytics  · Work example</div><h2 id="title1">Labour cost reporting<em>.</em></h2><p>What explains a change in payroll costs from one month to the next?</p><h3>Separating ongoing costs from one-off payments</h3><p>In my HR role, I compared monthly payroll totals by department in Excel. I checked staffing changes, overtime and allowances to explain where costs had moved.</p>
-<div class="panel green"><strong>Illustrative breakdown · $5,000 increase</strong>
-<div class="row">New hires<i style="--size:100%"></i><b>+$3,000</b></div>
-<div class="row">Overtime<i style="--size:50%"></i><b>+$1,500</b></div>
-<div class="row">Awards<i style="--size:16.67%"></i><b>+$500</b></div>
-<p>Fictional figures for this example. No employer payroll data is shown.</p></div>
-<h3>How I’d adjust the forecast</h3><p>I’d confirm start dates and budget a full month of pay for the new hires. I’d check next month’s holiday roster before carrying overtime forward and exclude the one-off awards.</p>
-<button class="next" aria-controls="project2">Next · Customer segmentation →</button></div></dialog><dialog id="project2" aria-labelledby="title2">
-<div class="topline"><small>03 / 03 · In progress</small><form method="dialog"><button autofocus>Close ×</button></form></div>
-<div class="story"><div class="label">Python · Clustering  · Proposed analysis</div><h2 id="title2">Customer segmentation<em>.</em></h2><p>How could a retailer group customers by purchasing behaviour?</p><h3>Building a customer profile</h3><p>I’d summarise each shopper’s purchase history using days since the last order, number of orders and total spend. Then I’d scale those measures and test whether similar patterns emerge across different time periods.</p>
-<div class="panel purple"><strong>Example profiles to test</strong>
-<p><b>Regular shoppers</b><br>Last order 5 days ago · 12 orders · $480 spent</p>
-<p><b>Previously active shoppers</b><br>Last order 95 days ago · 11 orders · $460 spent</p>
-<p>These profiles are fictional examples. The analysis is still in progress.</p></div>
-<h3>How I’d test a campaign</h3><p>Among previously active shoppers, I’d randomly select half to receive a return offer. After 30 days I’d compare repeat purchase rates and profit per customer across both groups, including the cost of discounts.</p>
-<button class="next" aria-controls="project0">Next · Coffee shop sales →</button></div></dialog><script>
-document.querySelectorAll('button[aria-controls]').forEach(button=>{
- button.onclick=()=>{
-  const previous=button.closest('dialog');
-  if(previous)previous.close();
-  const modal=document.getElementById(button.getAttribute('aria-controls'));
-  modal.showModal();
-  modal.scrollTop=0;
- };
-});
-document.querySelectorAll('dialog').forEach(d=>d.onclick=e=>{
- if(e.target===d && !d.matches(':hover'))d.close();
-});
-const copy=document.getElementById('copy');
-copy.onclick=async()=>{
- const link=document.querySelector('a[href^="mailto:"]');
- const address=link.getAttribute('href').slice(7);
- try{await navigator.clipboard.writeText(address);copy.textContent='Email copied ✓'}
- catch{window.prompt('Copy my email address',address)}
- setTimeout(()=>copy.textContent='Copy email',2200);
-};
-
-// Illustrative landscape, drawn locally without external libraries.
-const ctx=document.querySelector('canvas').getContext('2d');
-ctx.scale(2,2);
-ctx.strokeStyle='#e7e5dc';
-for(let x=32;x<=672;x+=40)ctx.strokeRect(x,30,0,440);
-for(let y=30;y<=470;y+=40)ctx.strokeRect(32,y,640,0);
-ctx.strokeStyle='#807e74';
-for(const x of [32,672])for(const y of [30,470]){
-ctx.beginPath();ctx.moveTo(x-6,y);ctx.lineTo(x+6,y);ctx.moveTo(x,y-6);ctx.lineTo(x,y+6);ctx.stroke()}
-const gauss=t=>Math.exp(-t*t);
-for(let i=0;i<=84;i++){
- const z=i/84;
- ctx.beginPath();
- for(let j=0;j<=240;j++){
- const u=j/240,x=15+560*u+110*z;
- const h=245*Math.exp(-Math.pow((u-.54+.14*z)/.234,6))*gauss((z-.32-.045*Math.sin(17*u))/.22)
- +145*gauss((u-.835)/.089)*gauss((z-.47)/.18)+100*gauss((u-.295)/.23)*gauss((z-.6)/.19)
- +67*gauss((u-.66)/.21)*gauss((z-.71)/.16);
- const y=223+202*z+36*u-h*(1+.023*Math.sin(33*u+z*7)+.012*Math.cos(78*u-z*10))-10*Math.sin(12*u+z*9)*Math.sin(Math.PI*z);
- ctx.lineTo(x,y)}
- ctx.strokeStyle=i<49?'#ee5423':'#c44319';ctx.lineWidth=1.25;ctx.stroke();
- ctx.lineTo(700,490);ctx.lineTo(0,490);ctx.fillStyle='#faf9f4';ctx.fill()
-}
-let seed=13;
-function random(){seed=seed*16807%2147483647;return seed/2147483647}
-for(const [x,y,color] of [[100,115,'#5140a0'],[196,62,'#8873d9'],[226,145,'#2e2759']]){
- for(let i=0;i<78;i++){
- const a=i*2.4,r=Math.sqrt(i)*6.4;
- const dot=document.createElementNS('http://www.w3.org/2000/svg','circle');
- dot.setAttribute('cx',x+Math.cos(a)*r+random()*5);
- dot.setAttribute('cy',y+Math.sin(a)*r*.71+random()*4);
- dot.setAttribute('r',1.6+random()*3);
- dot.setAttribute('fill',color);
- document.querySelector('#clusters').append(dot)
- }}
-</script>
-</body></html>
+<dialog id="case" aria-labelledby="caseTitle">
+<div class="topline"><small id="progress"></small><form method="dialog"><button autofocus>Close ×</button></form></div>
+<div class="story" id="story"></div></dialog>
+<script type="application/json" id="fallback">[
+  {
+    "title": "Coffee shop sales",
+    "category": "Practice dataset",
+    "tools": [
+      "Python",
+      "pandas"
+    ],
+    "status": "In progress",
+    "cover": "Coffee",
+    "description": "Which drinks sell the most, and how do three branches compare on revenue?",
+    "methodTitle": "Cleaning the sales records",
+    "method": "Three duplicate orders inflated sales by eight drinks and $24.50. I removed them, standardised product and branch names and kept three orders with missing payment methods under “Unknown”.",
+    "chartTitle": "Revenue by branch · 37 orders",
+    "chart": "Borrowdale | $101.50\nCBD | $90.50\nAvondale | $77.00",
+    "findings": "Borrowdale accounted for 37.7% of the $269 in revenue.",
+    "recommendationTitle": "What to check before ordering more stock",
+    "recommendations": "Lattes led with 27 of 87 drinks sold, ten more than mochas. Before increasing milk orders, I’d compare daily sales of all milk-based drinks with waste and delivery times at each branch.",
+    "github": "",
+    "dashboard": "",
+    "image": "",
+    "report": "",
+    "dataset": ""
+  },
+  {
+    "title": "Labour cost reporting",
+    "category": "Work example",
+    "tools": [
+      "Excel",
+      "HR analytics"
+    ],
+    "status": "In progress",
+    "cover": "Columns",
+    "description": "What explains a change in payroll costs from one month to the next?",
+    "methodTitle": "Separating ongoing costs from one-off payments",
+    "method": "In my HR role, I compared monthly payroll totals by department in Excel. I checked staffing changes, overtime and allowances to explain where costs had moved.",
+    "chartTitle": "Illustrative breakdown · $5,000 increase",
+    "chart": "New hires | +$3,000\nOvertime | +$1,500\nAwards | +$500",
+    "findings": "Fictional figures for this example. No employer payroll data is shown.",
+    "recommendationTitle": "How I’d adjust the forecast",
+    "recommendations": "I’d confirm start dates and budget a full month of pay for the new hires. I’d check next month’s holiday roster before carrying overtime forward and exclude the one-off awards.",
+    "github": "",
+    "dashboard": "",
+    "image": "",
+    "report": "",
+    "dataset": ""
+  },
+  {
+    "title": "Customer segmentation",
+    "category": "Proposed analysis",
+    "tools": [
+      "Python",
+      "Clustering"
+    ],
+    "status": "In progress",
+    "cover": "Clusters",
+    "description": "How could a retailer group customers by purchasing behaviour?",
+    "methodTitle": "Building a customer profile",
+    "method": "I’d summarise each shopper’s purchase history using days since the last order, number of orders and total spend. Then I’d scale those measures and test whether similar patterns emerge across different time periods.",
+    "chartTitle": "Example profiles to test",
+    "chart": "",
+    "findings": "Regular shoppers\nLast order 5 days ago · 12 orders · $480 spent\n\nPreviously active shoppers\nLast order 95 days ago · 11 orders · $460 spent\n\nThese profiles are fictional examples. The analysis is still in progress.",
+    "recommendationTitle": "How I’d test a campaign",
+    "recommendations": "Among previously active shoppers, I’d randomly select half to receive a return offer. After 30 days I’d compare repeat purchase rates and profit per customer across both groups, including the cost of discounts.",
+    "github": "",
+    "dashboard": "",
+    "image": "",
+    "report": "",
+    "dataset": ""
+  }
+]</script>
+<script src="script.js"></script></body></html>
